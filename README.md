@@ -1,2 +1,8 @@
-# MCA-MySQL-Practical-2026-27
-Daily MySQL practical exercises, SQL solutions, database design and learning evidence.
+# MCA MySQL Practical Repository
+
+## Student Information
+
+- Name: SIMREN ABY
+- Register Number: 26PMC151
+- Programme: MCA
+- Academic Year: 2026–2027
